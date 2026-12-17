@@ -14,9 +14,5 @@
   "81KVISITS": {
     "Moonstone": 300,
     "ExpiresAt": 1795671220
-  },
-  "SORRYFORBUGS": {
-    "Moonstone": 5000,
-    "ExpiresAt": 1797546406
   }
 }
