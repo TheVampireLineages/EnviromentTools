@@ -15,10 +15,6 @@
     "Moonstone": 300,
     "ExpiresAt": 1795671220
   },
-  "RERELEASE": {
-    "Moonstone": 5000,
-    "ExpiresAt": 1797546178
-  },
   "SORRYFORBUGS": {
     "Moonstone": 5000,
     "ExpiresAt": 1797546406
