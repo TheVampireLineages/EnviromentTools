@@ -18,5 +18,9 @@
   "WINTER": {
     "Moonstone": 1500,
     "ExpiresAt": 1797731925
+  },
+  "TESTE": {
+    "Moonstone": 50,
+    "ExpiresAt": 1798232384
   }
 }
