@@ -1,6 +1,19 @@
 {
   "success": true,
   "flags": {
+    "WinterTheme": {"valueType":"boolean","defaultValue":true,"userValues":{}},
+    "IceSkating": {"valueType":"boolean","defaultValue":true,"userValues":{}},
+    "SpawnProtection": {"valueType":"boolean","defaultValue":true,"userValues":{}},
+    "ProtectionTime": {"valueType":"number","defaultValue":60,"userValues":{}},
+    "GingerbreadEnabled": {"valueType":"boolean","defaultValue":true,"userValues":{}},
+    "GingerbreadPivotStuck": {"valueType":"boolean","defaultValue":true,"userValues":{}},
+    "Gingerbread1Damage": {"valueType":"number","defaultValue":0.1,"userValues":{}},
+    "Gingerbread2Damage": {"valueType":"number","defaultValue":0.1,"userValues":{}},
+    "Gingerbread3Damage": {"valueType":"number","defaultValue":0.08,"userValues":{}},
+    "Gingerbread2Reload": {"valueType":"number","defaultValue":8,"userValues":{}},
+    "Gingerbread3TeleportRate": {"valueType":"number","defaultValue":75,"userValues":{}},
+    "Gingerbread3TeleportCooldown": {"valueType":"number","defaultValue":4,"userValues":{}},
+    "Gingerbread3TeleportHealth": {"valueType":"number","defaultValue":80,"userValues":{}},
     "PlayerListKills": {
       "valueType": "boolean",
       "defaultValue": true,
